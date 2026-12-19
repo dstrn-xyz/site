@@ -1,0 +1,9 @@
+{
+  "placeholder": "ドキュメントを検索",
+  "loading": "ドキュメントを検索中",
+  "empty_title": "一致するドキュメントが見つかりません",
+  "empty_subtitle": "models、routing、components、database などのキーワードをお試しください",
+  "navigate": "移動",
+  "select": "選択",
+  "close": "閉じる"
+}

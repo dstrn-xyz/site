@@ -1,0 +1,16 @@
+{
+  "name": "dframework",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "serve": "dstrn serve"
+  },
+  "dependencies": {
+    "dframework": "file:../dframework",
+    "mysql2": "^3.5.0",
+    "highlight.js": "^11.11.1",
+    "marked": "^4.3.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "meta_title": "dframework | elegant by default",
+  "meta_description": "dframeworkは開発者体験、一貫性、パフォーマンスを追求して構築された、完全に統合されたjavascriptアプリケーションフレームワークです。",
+  "hero": {
+    "desc": "dframework は開発者体験、一貫性、そしてパフォーマンスを追求して構築された、完全に統合された javascriptアプリケーションフレームワークです。"
+  },
+  "marquee": {
+    "ssr": "統合サーバーサイドレンダリング",
+    "spa": "緻密なSPAナビゲーション",
+    "reactivity": "フロントエンドリアクティビティシステム",
+    "websockets": "ネイティブwebsocketサポート",
+    "orm": "ORMとクエリビルダー",
+    "templating": "viewコンパイルとテンプレートエンジン",
+    "assets": "アセットコンパイルと最適化",
+    "styling": "ユーティリティスタイルシステム",
+    "ui_components": "高性能なUIコンポーネント",
+    "jobs": "バックグラウンドジョブとスケジューラ",
+    "i18n": "多言語対応と翻訳",
+    "security": "セッション、csrf、セキュリティツール",
+    "native": "ネイティブランタイム統合"
+  },
+  "layers": {
+    "eyebrow": "アーキテクチャ",
+    "title": "すべてのレイヤーを、ひとつのフレームワークで",
+    "desc": "dframeworkはあらゆる部分においてDX重視の規約を徹底しているため、本質的な開発に集中でき、清潔で保守性の高いコードを実現します。",
+    "item1": "データベース orm、routing、templating などを完備",
+    "item2": "洗練された統合開発ツール",
+    "item3": "apache 2.0 による寛容なライセンス",
+    "item4": "全レイヤーを網羅するドキュメント",
+    "cta": "すべての機能を見る",
+    "toggle_route": "route",
+    "toggle_controller": "controller",
+    "toggle_orm": "orm",
+    "toggle_storage": "storage",
+    "toggle_view": "view",
+    "toggle_reactivity": "reactivity",
+    "window_title": "dframework project"
+  },
+  "spa": {
+    "eyebrow": "spa router",
+    "title": "緻密なDOM更新と自動クリーンアップ",
+    "desc": "HTMLとして遷移先を取得し、変更されたDOM領域のみをモーフィング更新します。スコープがページから離れた瞬間に、タイマー、リスナー、処理中のリクエストを即座に破棄します。"
+  },
+  "batcher": {
+    "eyebrow": "transparent query batcher",
+    "title": "N+1 クエリ問題からの完全な解放",
+    "desc1": "dframework の透過的な最適化レイヤーが、リクエストコンテキストごとにすべてのクエリを自動的に捕捉してバッチ処理します。",
+    "desc2": "開発者の余分な作業や設定を必要とせず、時間、労力、計算リソースを削減します。",
+    "badge_off": "sequential",
+    "badge_on": "batched"
+  },
+  "dx": {
+    "eyebrow": "developer experience",
+    "title": "例外から修正まで数秒で完結",
+    "desc": "ブラウザでの的確なスタックトレース、デバッグバーによるリアルタイム監視、エディタでの自動クイックフィックスがシームレスに連動します。"
+  },
+  "reactivity": {
+    "eyebrow": "reactivity",
+    "title": "2つの属性による状態同期",
+    "dlive_desc": "データ変更の原因にかかわらず、常に最新状態に保つ領域に使用します。",
+    "dwire_desc": "意図的なユーザーアクションに対して特定の結果を期待する領域に使用します。",
+    "increment": "カウントアップ",
+    "database": "database"
+  },
+  "benchmarks": {
+    "eyebrow": "パフォーマンス",
+    "title": "ベンチマーク結果",
+    "faster_fastify": "fastifyより高速",
+    "faster_express": "expressより高速",
+    "metric1_label": "高負荷時の常駐メモリ使用量",
+    "metric2_label": "expressのベースラインメモリフットプリントに対する割合",
+    "metric3_label": "テンプレートミドルウェアチェーンによるスループット低下",
+    "footer_text": "測定結果とマイクロベンチマークは、公開リポジトリの",
+    "suite_link": "ベンチマークスイート",
+    "footer_suffix": "で再現可能です。",
+    "toggle_json": "json (pipelined)",
+    "toggle_ssr": "ssr (non pipelined)"
+  },
+  "closed_world": {
+    "eyebrow": "closed world",
+    "title": "クローズドワールドという選択",
+    "desc": "アダプターレイヤーや競合するアーキテクチャパターンは設計思想として排除されています。それらが劣っているからではなく、サブシステムの境界を越えて最適化するランタイムとは両立しないためです。",
+    "pill_bundlers": "vite および外部バンドラー",
+    "pill_engines": "代替レンダリングエンジン",
+    "pill_dirs": "設定可能なディレクトリ構造",
+    "pill_partial": "部分的な導入"
+  },
+  "native": {
+    "beyond_browser": "ブラウザの枠を越えて",
+    "phone_title": "webアプリはすでにネイティブアプリ",
+    "phone_desc": "dframeworkはdesktop、ios、androidのネイティブ統合を提供します。2つ未満のコマンドで全プラットフォーム上で動作するアプリケーションを起動できます。"
+  },
+  "skill": {
+    "eyebrow": "agentic engineering",
+    "title": "AIコーディングエージェントのための設計知識",
+    "desc": "アーキテクチャ規約、詳細なトピックリファレンスにより、自律型AIエージェントが初手から規約に沿ったdframeworkコードを生成します。",
+    "prompt": "ルート、eager loadリレーション、ビュー付きのプロフィールページを作成",
+    "thinking": "思考中",
+    "thought": "思考完了",
+    "thought1": "dframeworkスキル規約を読み込み",
+    "thought2": "グローバルRouteファサードで登録 (import不要)",
+    "thought3": "パフォーマンスのためUser.with('profile')でeager load",
+    "thought4": "resを変更せずreturn render()を返す",
+    "writing": "生成中",
+    "reply": "ルート、コントローラー、プロフィールビューを作成しました",
+    "placeholder": "質問する、@でメンション、/でアクション",
+    "cta": "agent skillを見る"
+  },
+  "faq": {
+    "eyebrow": "faq",
+    "title": "よくある質問",
+    "desc": "dframeworkの概要、はじめ方、デプロイ方法、コミュニティへの連絡先など、よくある質問への回答です。",
+    "q1": "dframeworkとは何ですか",
+    "a1": "dframeworkは、ルーティング、データベースモデル、ビュー、リアクティビティ、websocket、バックグラウンドジョブ、ネイティブアプリ化までを1つにまとめたフルスタックjavascriptフレームワークです。",
+    "q2": "dframeworkは無料ですか",
+    "a2": "はい。apache 2.0ライセンスの完全無料オープンソースであり、有料プランやトライアル、テレメトリはありません。",
+    "q3": "初心者でも使いやすいですか",
+    "a3": "はい。すべてのプロジェクトが共通のフォルダ構成と明確な規約に沿っているため、外部ライブラリやビルドツールを個別に組み合わせることなくすぐに開発を始められます。",
+    "q4": "他のnodeフレームワークと何が違いますか",
+    "a4": "多くのnodeフレームワークはルーティングのみを提供し、ormやバンドラー、css、ジョブキューなどは自分で組み合わせる必要があります。dframeworkは高速なネイティブトランスポートとともにスタック全体を1つのランタイムに統合しています。",
+    "q5": "必要なnodeのバージョンと対応データベースを教えてください",
+    "a5": "最新のnode.js上で動作し、mysql、postgresql、sqliteを標準でサポートしています (node 22以上では外部依存なしの組み込みsqliteに対応)。",
+    "q6": "apiサーバーの構築だけに使えますか",
+    "a6": "はい。htmlビューを描画せず、コントローラーからjsonレスポンスを直接返し、標準のバリデーションや認証、レート制限ミドルウェアを組み合わせてapi専用として利用できます。",
+    "q7": "どこにデプロイできますか",
+    "a7": "vpsやクラウドサーバーなどnode.jsが動く環境ならどこでもデプロイできます。組み込みのdeployコマンドを使えば、自動https付きのlinuxサーバー構成や、caddyまたはcloudflare経由の構成を簡単に構築できます。",
+    "q8": "モバイルアプリやデスクトップアプリも作れますか",
+    "a8": "はい。付属のネイティブランタイムとデバイスブリッジを使って、既存のdframeworkアプリをios、android、デスクトップ向けのネイティブアプリとしてパッケージ化できます。",
+    "q9": "aiコーディングエージェントに対応していますか",
+    "a9": "はい。厳格な規約と公式のdframeworkスキルにより、aiコーディングエージェントが初回から規約に沿ったルート、モデル、ビュー、テストを生成できます。",
+    "q10": "はじめ方やコアチームへの連絡方法を教えてください",
+    "a10": "npmでcliをグローバルインストールし、dstrn init myappを実行して最初のプロジェクトを作成してください。質問やバグ報告、コントリビュートはdiscordコミュニティまたはgithubリポジトリから行えます。",
+    "cta_discord": "discordに参加",
+    "cta_github": "githubを見る"
+  },
+  "install": {
+    "eyebrow": "縛りのないオープン性",
+    "title": "インストールしてソースを読み、自ら確かめる",
+    "desc": "トライアルやサインアップ、オプトアウトが必要なテレメトリはありません。apache 2.0ライセンスで公開されており、1つのコマンドでアプリケーションが立ち上がります。",
+    "terminal": "terminal",
+    "docs_btn": "ドキュメントを見る",
+    "source_btn": "ソースコードを読む"
+  }
+}

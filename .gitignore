@@ -1,0 +1,10 @@
+node_modules/
+storage/
+.vscode
+.env
+logs/
+.DS_Store
+**/.DS_Store
+.dframework_history
+native/runtimes
+native/builds

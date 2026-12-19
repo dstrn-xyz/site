@@ -1,0 +1,369 @@
+.agent-flow {
+  position: relative;
+  z-index: 1;
+  container-type: inline-size;
+  container-name: agentflow;
+  display: flex;
+  flex-direction: column;
+  height: 290px;
+  background: var(--container);
+  border: 1px solid var(--border-muted);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.agent-flow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 14%;
+  right: 14%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.agent-feed {
+  flex: 1;
+  min-height: 0;
+  overflow-y: hidden;
+  padding: 1.05em 1.05em 0.9em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 18px, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 18px, #000 100%);
+  transition: opacity 0.35s ease;
+}
+
+.agent-flow.is-resetting .agent-feed {
+  opacity: 0;
+}
+
+.agent-msg-user {
+  display: none;
+  align-self: flex-end;
+  max-width: 88%;
+  padding: 0.62em 0.88em;
+  background: color-mix(in srgb, var(--content-l) 5%, transparent);
+  border: var(--border);
+  border-radius: 10px 10px 3px 10px;
+  font-size: 0.78em;
+  line-height: 1.45;
+  color: var(--content-l);
+}
+
+.agent-msg-user.is-visible {
+  display: block;
+  animation: agentSlideIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.agent-msg-assistant {
+  display: none;
+  flex-direction: column;
+  gap: 0.72em;
+}
+
+.agent-msg-assistant.is-visible {
+  display: flex;
+  animation: agentSlideIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.agent-think {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  transition: opacity 0.45s ease;
+}
+
+.agent-think.is-done {
+  opacity: 0.46;
+}
+
+.agent-think-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.73em;
+  letter-spacing: 0.01em;
+  color: var(--content-d);
+}
+
+.agent-think-head i {
+  font-size: 1.05em;
+  color: var(--accent);
+}
+
+.agent-think.is-thinking .agent-think-label {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--content-l) 36%, transparent) 0%,
+    var(--content-l) 50%,
+    color-mix(in srgb, var(--content-l) 36%, transparent) 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: agentShimmer 1.5s linear infinite;
+}
+
+.agent-thoughts {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.24em;
+  padding-left: 0.85em;
+  margin-left: 0.32em;
+  border-left: var(--border);
+  overflow: hidden;
+}
+
+.agent-think.is-thinking .agent-thoughts::before {
+  content: "";
+  position: absolute;
+  top: -35%;
+  left: -1px;
+  width: 1px;
+  height: 35%;
+  background: linear-gradient(180deg, transparent, var(--accent), transparent);
+  animation: agentRailScan 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.agent-thought {
+  display: none;
+  font-size: 0.71em;
+  line-height: 1.46;
+  color: var(--content-d);
+}
+
+.agent-thought.is-visible {
+  display: block;
+  animation: agentSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.agent-files {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65em;
+  padding-left: 0.15em;
+}
+
+.agent-file {
+  display: none;
+  border-top: var(--border);
+  padding-top: 0.62em;
+}
+
+.agent-file.is-visible {
+  display: block;
+  animation: agentSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.agent-file-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5em;
+  margin-bottom: 0.34em;
+  font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.7em;
+}
+
+.agent-file-path {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  color: var(--content-l);
+}
+
+.agent-file-path i {
+  color: var(--accent);
+  opacity: 0.85;
+  font-size: 0.95em;
+}
+
+.agent-file-state {
+  font-size: 0.92em;
+  color: var(--content-d);
+  display: inline-flex;
+  align-items: center;
+}
+
+.agent-file.is-writing .agent-file-state {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--content-l) 32%, transparent) 0%,
+    var(--content-l) 50%,
+    color-mix(in srgb, var(--content-l) 32%, transparent) 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: agentShimmer 1.4s linear infinite;
+}
+
+.agent-file.is-written .agent-file-state {
+  color: var(--green);
+}
+
+.agent-file-code {
+  padding: 0.5em 0.72em;
+  background: color-mix(in srgb, var(--content-l) 3%, transparent);
+  border-left: 2px solid var(--border-muted);
+  border-radius: 0 4px 4px 0;
+  overflow-x: auto;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.agent-file-code::-webkit-scrollbar {
+  height: 0;
+}
+
+.agent-file.is-writing .agent-file-code {
+  border-left-color: var(--accent);
+  background: color-mix(in srgb, var(--content-l) 5%, transparent);
+}
+
+.agent-file-code code {
+  display: block;
+  font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.7em;
+  line-height: 1.56;
+  white-space: pre;
+  color: var(--content-l);
+}
+
+.agent-reply {
+  display: none;
+  font-size: 0.76em;
+  line-height: 1.45;
+  color: var(--content);
+  padding-bottom: 0.15em;
+}
+
+.agent-reply.is-visible {
+  display: block;
+  animation: agentSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.agent-composer {
+  flex-shrink: 0;
+  padding: 0.65em 0.85em;
+  border-top: var(--border);
+  background: var(--container-l);
+}
+
+.agent-input-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7em;
+  padding: 0.55em 0.75em;
+  background: var(--container);
+  border: var(--border);
+  border-radius: 8px;
+  transition: border-color 0.25s ease;
+}
+
+.agent-input-box.is-typing {
+  border-color: var(--border-normal);
+}
+
+.agent-input-text {
+  font-size: 0.76em;
+  line-height: 1.4;
+  min-height: 1.4em;
+  color: var(--content-d);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.agent-input-box.is-typing .agent-input-text {
+  color: var(--content-l);
+}
+
+.agent-send {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--content-d);
+  font-size: 0.95em;
+  transition: color 0.2s ease, transform 0.16s ease;
+}
+
+.agent-send.is-ready {
+  color: var(--accent);
+}
+
+.agent-send.is-sending {
+  color: var(--accent);
+  transform: scale(0.84);
+}
+
+.agent-caret {
+  display: inline-block;
+  width: 0.42em;
+  height: 1.04em;
+  vertical-align: -0.15em;
+  margin-left: 1px;
+  background: var(--accent);
+  animation: agentCaretBlink 0.7s steps(2, start) infinite;
+}
+
+@keyframes agentSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes agentShimmer {
+  0% {
+    background-position: 110% 0;
+  }
+  100% {
+    background-position: -110% 0;
+  }
+}
+
+@keyframes agentRailScan {
+  0% {
+    top: -35%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes agentCaretBlink {
+  0%, 49% {
+    opacity: 0.95;
+  }
+  50%, 100% {
+    opacity: 0.15;
+  }
+}
+
+@container agentflow (max-width: 440px) {
+  .agent-file-code code {
+    font-size: 0.63em;
+  }
+}

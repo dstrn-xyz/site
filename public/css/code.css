@@ -1,0 +1,119 @@
+.code-pre {
+  margin: 0;
+  padding: .875em 0;
+  font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: .8125em;
+  line-height: 1.6;
+  white-space: pre;
+  background: none;
+  border: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+.code-pre::-webkit-scrollbar{
+  height: 0;
+}
+
+.code-row {
+  display: flex;
+  align-items: baseline;
+  min-height: 1.6em;
+}
+
+.code-ln {
+  flex-shrink: 0;
+  width: 2.75em;
+  padding: 0 .75em 0 0;
+  text-align: right;
+  color: color-mix(in srgb, var(--content-l) 26%, transparent);
+  font-size: .75em;
+  user-select: none;
+  line-height: inherit;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.code-line {
+  flex: 1;
+  color: var(--content-l);
+  padding-inline: 1em;
+  line-height: inherit;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--content-d);
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag {
+  color: var(--red);
+}
+
+.hljs-addition {
+  color: var(--green);
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: var(--green);
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-boolean {
+  color: var(--blue);
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-name,
+.hljs-selector-id {
+  color: var(--accent-l);
+}
+
+.hljs-variable,
+.hljs-attr,
+.hljs-attribute,
+.hljs-template-variable {
+  color: var(--orange);
+}
+
+.hljs-type,
+.hljs-built_in,
+.hljs-builtin-name,
+.function_ {
+  color: var(--orange);
+}
+
+.hljs-params {
+  color: var(--content);
+}
+
+.hljs-meta {
+  color: var(--content-d);
+}
+
+.hljs-deletion {
+  color: var(--red-inactive);
+}
+
+.hljs-tag {
+  color: var(--green);
+}
+
+.hljs-property {
+  color: var(--blue);
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: 700;
+}
